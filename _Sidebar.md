@@ -4,4 +4,4 @@
   * [Product Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog)
   * [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences)
   * [UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UML-Diagram)
-  * [Resource: User Story](https://github.com/CMPUT301F20T21/Book_Friends/wiki/User-Story-(from-eclass))
+  * [(Resource: eclass User Story)](https://github.com/CMPUT301F20T21/Book_Friends/wiki/User-Story-(from-eclass))
