@@ -1,4 +1,6 @@
-# This page is used as the product backlog for this project 
+# This page is used as the product backlog Book Friends
+
+**Note**: Once all the user stories(US) are included and no more edits need to be made, sort the table based on the priority of the US.
 
 | Priority | US ID | Story | Risk Level | Estimated Story Points |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
