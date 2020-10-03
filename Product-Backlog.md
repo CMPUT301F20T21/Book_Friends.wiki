@@ -1,6 +1,6 @@
 # This page is used as the product backlog for this project 
 
-| Column 1 Header | US ID | Column 3 Header |
+| Priority | US ID | Column 3 Header |
 | :-------------: | :-------------: | :-------------: |
 | Row 1 Column 1 | [US 01.01.01](https://github.com/CMPUT301F20T21/Book_Friends/wiki/User-Story-(from-eclass)#us-010101) | Row 1 Column 3 |
 | Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 |
