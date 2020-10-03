@@ -10,3 +10,4 @@ Welcome to the Book_Friends wiki!
 
 ## Developer Center
 * [Coding Standard](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Coding-Standards)
+* [Learning Resources](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Learning-Resources)
