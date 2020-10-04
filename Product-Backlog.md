@@ -4,7 +4,10 @@
 
 | Priority | US ID | Story | Risk Level | Estimated Story Points |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
-| Row 1 Column 1 | US 01.01.01 | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN).| | |
-| Row 2 Column 1 | Row 2 Column 2 | Row 2 Column 3 | | |
-| Row 3 Column 1 | Row 3 Column 2 | Row 3 Column 3 | | |
-| Row 4 Column 1 | Row 4 Column 3 | Row 4 Column 3 | | |
+| 3 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | Low | 2 |
+| 3 | US 08.02.01 | As an owner, I want to delete any attached photograph for a book of mine | Low | 1 |
+
+| 3 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | Low | 1 |
+| 3 | US 09.01.01 | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book | Medium | 8 |
+| 3 | US 09.02.01 | As a borrower, I want to view the geo location of where to receive a book I will be borrowing | Medium | 3 |
+
