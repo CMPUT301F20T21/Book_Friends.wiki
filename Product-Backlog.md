@@ -2,8 +2,8 @@
 
 **Note**: Once all the user stories(US) are included and no more edits need to be made, sort the table based on the priority of the US.
 
-| Priority | US ID | Story | Risk Level | Estimated Story Points |
-| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
+| Priority | US ID | Story | Risk Level | Estimated Story Points | Rationale |
+| :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-----------: |
 | 3 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | Low | 2 |
 | 3 | US 08.02.01 | As an owner, I want to delete any attached photograph for a book of mine | Low | 1 |
 | 3 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | Low | 1 |
