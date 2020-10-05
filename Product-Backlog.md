@@ -8,7 +8,7 @@
 | 3 | US 01.02.01 | As an owner, I want the book description by scanning it off the book (at least the ISBN). | This makes it convenient to add books without typing a lot. | Low | 8 |
 | 1 | US 01.03.01 | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | This is essential for users to manage book status | High | 1 |
 | 1 | US 01.04.01 | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. | Essential activity for the app. | Medium | 3 |
-| 3 | US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | Additional to 01.04.01 | Low | 2 |
+| 2 | US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | Additional to 01.04.01 | Low | 2 |
 | 1 | US 01.06.01 | As an owner, I want to view and edit a book description in my books. | Basic/essential activity for the app. | Low | 2 |
 | 1 | US 01.07.01 | As an owner, I want to delete a book in my books. | Basic/essential activity for the app. | Low | 1 |
 | 3 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | | Low | 2 |
