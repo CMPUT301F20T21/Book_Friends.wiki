@@ -17,5 +17,5 @@
 | 3 | US 05.01.01 | As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.) | Low | 2 |
 | 3 | US 05.02.01 | As an owner, I want to decline a request on one of my books.| Low | 2 |
 | 3 | US 05.03.01 | As a borrower, I want to be notified of an accepted request.| Low | 2 |
-| 3 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Low | 2 |
+| 3 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Low | 1 |
 
