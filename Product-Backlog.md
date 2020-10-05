@@ -29,9 +29,10 @@
 | 3 | US 04.02.01 | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. | | Low | 1 |
 | 3 | US 04.03.01 | As an owner, I want to be notified of a request. | | Low | 2 |
 | 3 | US 04.04.01 |As an owner, I want to view all the requests on one of my books. | | Low | 2 |
-| 3 | US 02.01.01 |As an owner or borrower, I want a profile with a unique username and my contact information. | | Low | 2 |
-| 3 | US 02.02.01 |As an owner or borrower, I want to edit the contact information in my profile. | | Low | 2 |
-| 3 | US 02.03.01 |As an owner or borrower, I want to retrieve and show the profile of a presented username. | | Low | 2 |
-| 3 | US 03.01.01 |As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword. | | Low | 2 |
-| 3 | US 03.02.01 |As a borrower, I want search results to show each book with its description, owner username, and status. | | Low | 2 |
+| 3 | US 02.01.01 |As an owner or borrower, I want a profile with a unique username and my contact information. | Allow user to view profile info | Low | 2 |
+| 3 | US 02.02.01 |As an owner or borrower, I want to edit the contact information in my profile. | Allow user to edit their info freely | Low | 2 |
+| 3 | US 02.03.01 |As an owner or borrower, I want to retrieve and show the profile of a presented username. | Allow user to view basic info of another user | Low | 2 |
+| 3 | US 03.01.01 |As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword. | Allow user to search for available books | Low | 2 |
+| 3 | US 03.02.01 |As a borrower, I want search results to show each book with its description, owner username, and status. | Allow user to see search results of any book | Low | 2 |
+
 
