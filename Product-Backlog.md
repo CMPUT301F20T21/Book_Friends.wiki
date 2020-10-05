@@ -11,11 +11,11 @@
 | 2 | US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | Additional to 01.04.01 | Low | 2 |
 | 1 | US 01.06.01 | As an owner, I want to view and edit a book description in my books. | Basic/essential activity for the app. | Low | 2 |
 | 1 | US 01.07.01 | As an owner, I want to delete a book in my books. | Basic/essential activity for the app. | Low | 1 |
-| 3 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | | Low | 2 |
-| 3 | US 08.02.01 | As an owner, I want to delete any attached photograph for a book of mine | | Low | 1 |
-| 3 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | | Low | 1 |
-| 3 | US 09.01.01 | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book | | Medium | 8 |
-| 3 | US 09.02.01 | As a borrower, I want to view the geo location of where to receive a book I will be borrowing | | Medium | 3 |
+| 2 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | This can attract users to borrow my book | Low | 2 |
+| 2 | US 08.02.01 | As an owner, I want to delete any attached photograph for a book of mine | Owner can change a photograph if he/she accidentally selected the incorrect one | Low | 1 |
+| 2 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | This gives more information about the specific book | Low | 1 |
+| 3 | US 09.01.01 | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book | This can let the borrower know where he need to go to receive | Medium | 8 |
+| 3 | US 09.02.01 | As a borrower, I want to view the geo location of where to receive a book I will be borrowing | This can let the borrower know where he need to go to receive | Medium | 3 |
 | 3 | US 06.01.01 | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed | | Low | 2 |
 | 3 | US 06.02.01 | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it | | Low | 2 |
 | 3 | US 06.03.01 | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username | | Low | 1 |
