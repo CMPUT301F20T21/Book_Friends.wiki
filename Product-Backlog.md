@@ -16,7 +16,7 @@
 | 2 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | This gives more information about the specific book | Low | 1 |
 | 3 | US 09.01.01 | As an owner, I want to specify a geo location on a map of where to receive a book when I accept a request on the book | This can let the borrower know where he need to go to receive the book without getting lost | Medium | 8 |
 | 3 | US 09.02.01 | As a borrower, I want to view the geo location of where to receive a book I will be borrowing | This can let the borrower know where he need to go to receive the book without getting lost | Medium | 3 |
-| 3 | US 06.01.01 | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed | | Low | 2 |
+| 3 | US 06.01.01 | As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed | Allow user to scan the book ISBN and mark it as borrowed| Low | 2 |
 | 3 | US 06.02.01 | As a borrower, I want to receive an accepted book by scanning the book ISBN code to confirm I have borrowed it | | Low | 2 |
 | 3 | US 06.03.01 | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username | | Low | 1 |
 | 3 | US 07.01.01 | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available | | Low | 2 |
