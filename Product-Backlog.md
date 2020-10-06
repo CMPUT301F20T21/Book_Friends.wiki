@@ -21,10 +21,10 @@
 | 3 | US 06.03.01 | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username | This let borrower to see the list of borrowed books with details| Low | 1 |
 | 3 | US 07.01.01 | As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available | Similar to 06.02.01 but mark the book as available| Low | 2 |
 | 3 | US 07.02.01 | As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available | Similar to 06.01.01 but mark the book as available| Low | 2 |
-| 3 | US 05.01.01 | As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.) | | Low | 2 |
-| 3 | US 05.02.01 | As an owner, I want to decline a request on one of my books.| | Low | 2 |
-| 3 | US 05.03.01 | As a borrower, I want to be notified of an accepted request.| | Low | 1 |
-| 3 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | | Low | 1 |
+| 3 | US 05.01.01 | As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.) | Allow the owner to choose to accept which request. | Low | 2 |
+| 3 | US 05.02.01 | As an owner, I want to decline a request on one of my books.|Allow the owner to choose to decline which request. | Low | 2 |
+| 3 | US 05.03.01 | As a borrower, I want to be notified of an accepted request.| Let the borrower get noticed which request has been accepted.| Low | 1 |
+| 3 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Allow the borrower to view the details of books that have been accepted. | Low | 2 |
 | 3 | US 04.01.01 | As a borrower, I want to request a book that is not currently accepted or borrowed.| | Low | 2 |
 | 3 | US 04.02.01 | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. | | Low | 1 |
 | 3 | US 04.03.01 | As an owner, I want to be notified of a request. | | Low | 2 |
