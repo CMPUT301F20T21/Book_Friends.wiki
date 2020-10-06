@@ -27,7 +27,7 @@
 | 3 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Allow the borrower to view the details of books that have been accepted. | Low | 2 |
 | 1 | US 04.01.01 | As a borrower, I want to request a book that is not currently accepted or borrowed.| It is necessary to inform a borrower if the book is available. | Low | 2 |
 | 1 | US 04.02.01 | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. |It is necessary for a reader to know the details of the book. | Low | 1 |
-| 1 | US 04.03.01 | As an owner, I want to be notified of a request. | The owner needs to know if anyone needs his book. | Low | 2 |
+| 2 | US 04.03.01 | As an owner, I want to be notified of a request. | The owner needs to know if anyone needs his book. | Low | 2 |
 | 1 | US 04.04.01 |As an owner, I want to view all the requests on one of my books. | It allows the owner to have the right to choose who could borrow the book. | Low | 2 |
 | 3 | US 02.01.01 |As an owner or borrower, I want a profile with a unique username and my contact information. | Allow user to view profile info | Low | 2 |
 | 3 | US 02.02.01 |As an owner or borrower, I want to edit the contact information in my profile. | Allow user to edit their info freely | Low | 2 |
