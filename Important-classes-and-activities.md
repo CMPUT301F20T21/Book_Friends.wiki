@@ -1,4 +1,4 @@
-## Below list important classes and activities to consider when building the mock UI and/or UML class diagrams
+## Below are a list of important classes and activities to consider when building the mock UI and/or UML class diagrams
 
 1. LoginScreen
 * provides user the ability to login, or create a new account
