@@ -1,8 +1,8 @@
 # This page will keep track of our team meeting notes throughout the project
 
 ### Wednesday Oct 7, 2020
-1. Go over the constructed key classes and activities with the team to determine if any part needs revision 
-2. Assign each team member to either work on either work the UI Mockup(using Figma) or UML(using Lucidchart)
+1. Go over the constructed important classes and activities with the team to determine if any part needs revision 
+2. Assign each team member to either work on the UI Mockup(using Figma) or UML(using Lucidchart)
 
 ### Monday Oct 5, 2020
 During the meeting:
