@@ -30,11 +30,11 @@ All functionalities in this  this section of US stories can be incorporated with
 * User who tap the "To request a book" will go to Requesting activity
 1.Requesting activity
 * This activity should allow user to choose available books from book list.
- * To do so, add a button "choose available books", tapping this should lead user to "book list activity"
- * There should be a "check if the book available" function, only books are allowed to borrow will appear in the book list after clicking 
- "choose available books".        (***personal idea for doing this***)
- * Have "OK" "Cancel" button to finish choosing or cancel choosing. Back to "Requesting activity" 
- * Have "SEND" button to send request, "CANCEL" button to cancel request
+   * To do so, add a button "choose available books", tapping this should lead user to "book list activity"
+   * There should be a "check if the book available" function, only books are allowed to borrow will appear in the book list after clicking 
+     "choose available books".        (***personal idea for doing this***)
+   * Have "OK" "Cancel" button to finish choosing or cancel choosing. Back to "Requesting activity" 
+   * Have "SEND" button to send request, "CANCEL" button to cancel request
 2.View request status activity
 * This activity should allow user to view the details of the requested book
  * below information should be passed:
