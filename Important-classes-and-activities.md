@@ -42,7 +42,22 @@ All functionalities in this  this section of US stories can be incorporated with
    * ISBN number (unique)
    * Book name 
    * Book status
-3.
+3. Notification for owner Activity
+This function incorporates with Main Activity, to see the notification, user should choose owner component, then go to Notification Activity to see the notification.
+
+4.View request status activity(for owner)
+* This activity should allow user to view the details of the requested book
+ * below information should be passed:
+   * the Book entity class, OR
+   * ISBN number (unique)
+   * Book name 
+   * Book status(different for each user)
+
+ 
+
+
+
+ 
 
 ### User Profile (US 02.0X.01)
 1. UserProfile activity
