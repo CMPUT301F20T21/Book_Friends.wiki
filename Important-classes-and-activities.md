@@ -77,3 +77,19 @@ This function incorporates with Main Activity, to see the notification, user sho
 * owner username: string
 * description: string
 * status: string
+
+### Borrowing (US 06.0X.01)
+1. Scanner activity
+* This is an essential activity. There should be a button that pop up the camera, which allows user to scan a ISBN code of a book
+* Also allows the user to specify the action after scanning a ISBN code (the app should know if the scanned book belongs to the user or not so that it can set him/her as owner or borrower) For this part, the action will result in the status change of the book (set to "borrowed")
+2. List of borrowed books activity
+* the activity will displays a list of books that have been borrowed by each user (No edit allowed)
+3. Entity classes
+* The camera with a functionality of scanning ISBN codes should be the main class
+* And a class that corresponds to the display of borrowed books.
+### Returning (US 07.0x.01)
+1. Scanner activity
+* This scanner activity of returning and borrowing should be the same. The only difference is the action after scanning ISBN codes
+* For this, the status of the scanned book should be set to "available"
+2. Entity classes
+* Same as borrowing
