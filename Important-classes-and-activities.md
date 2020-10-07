@@ -22,3 +22,7 @@ All functionalities in this  this section of US stories can be incorporated with
     * Book name (optional)
 * To finish this child activity, the geo location should be saved to the book entity class or to the backend server
 * There should also be a "back" or "cancel" button that will cancel this activity
+
+### Accepting(US 05.0X.01)
+* Function incorporates with "requesting activity". Have "accept" and "decline" bottom to accept or decline a request.
+* Function incorporates with "book list activity" to view the details of accepted book requests as a borrower.
