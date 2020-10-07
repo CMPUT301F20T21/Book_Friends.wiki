@@ -44,4 +44,21 @@ All functionalities in this  this section of US stories can be incorporated with
    * Book status
 3.
 
- 
+### User Profile (US 02.0X.01)
+1. UserProfile activity
+* Display unique username
+* This activity allow user to view or edit their contact information
+* This activity also allow user to view other user information, but no edit permission.
+2. User entity class
+* username: string (needs to be unique, handled when registering)
+* contact information: string
+
+### Searching (US 03.0X.01)
+1. Searching activity
+* This activity will include a search bar where user can input a keyword
+* This activity will return a list of books that are not currently accepted or borrowed whose description contains the keyword.
+* Search result will be a list item with description, owner username, and status.
+2. SearchResult entity class
+* owner username: string
+* description: string
+* status: string
