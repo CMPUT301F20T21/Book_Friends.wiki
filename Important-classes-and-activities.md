@@ -27,7 +27,7 @@ All functionalities in this  this section of US stories can be incorporated with
 * Function incorporates with "book list activity" to view the details of accepted book requests as a borrower.
 
 
-### Requesting(US 05.0X.01)
+### Requesting(US 04.0X.01)
 * Requesting function should incorporates with "Main activity". Have "To request a book" button to request book
 * User who tap the "To request a book" will go to Requesting activity
 
@@ -46,6 +46,7 @@ All functionalities in this  this section of US stories can be incorporated with
    * ISBN number (unique)
    * Book name 
    * Book status
+
 3. Notification for owner Activity
 This function incorporates with Main Activity, to see the notification, user should choose owner component, then go to Notification Activity to see the notification.
 
