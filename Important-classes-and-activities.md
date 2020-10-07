@@ -23,8 +23,15 @@ All functionalities in this  this section of US stories can be incorporated with
 * There should also be a "back" or "cancel" button that will cancel this activity
 
 ### Accepting(US 05.0X.01)
-* Function incorporates with "requesting activity". Have "accept" and "decline" bottom to accept or decline a request.
-* Function incorporates with "book list activity" to view the details of accepted book requests as a borrower.
+1. Accept/Decline activity
+* This activity incorporates with "requesting activity". 
+* It has "accept" and "decline" bottom to accept or decline a request.
+2. Notification activity
+* This activity incorporates with "MainActivity". 
+* Add Notification component in MainActivity to see all notifications
+3. View accepted activity
+* This activity allows viewing the list of accepted book requests as a borrower.
+* Get detailed information from Book entity class with its description and owner username.
 
 
 ### Requesting(US 04.0X.01)
