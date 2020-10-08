@@ -2,7 +2,16 @@
 
 ### Wednesday Oct 7, 2020
 1. Go over the constructed important classes and activities with the team to determine if any part needs revision 
+   * This is just some ideas, and not the final decision/implementation
+
 2. Assign each team member to either work on the UI Mockup(using Figma) or UML(using Lucidchart)
+Mockup - Ze, Lucas, Qi
+UML - Meilin, Khang, Trung
+
+Task for next few days:
+Mockup - Construct the login and main screen page, include navigation and top tabs
+UML - Construct the entity classes and common activities, don't worry about relationship as for now
+    * prioritize more on entity classes
 
 ### Monday Oct 5, 2020
 During the meeting:
