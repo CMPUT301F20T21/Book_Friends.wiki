@@ -10,8 +10,49 @@
 * Have a bottom navigation including at least three components: owner, borrower, and me(where user can view their own information and profile)
   * Resource to consider: https://material.io/components/bottom-navigation
 
+***
+
+### Books (US 01.0X.01)
+
+#### Entities
+
+##### Book (discuss)
+* ISBN: the unique isbn code for identifying a book
+* title, author, published_at, etc.
+> lucas: This is not a physical book, but a publication record. a physical book owned by a user should be another entity for clearer data.
+
+##### OwnedBook (alt name: BookCopy) (discuss)
+* ISBN
+* status: one of (available, requested, accepted, borrowed)
+* owner: User.username
+* description: optional text filled by owner
+* possibly overwrite/mask the publication's book details?
+> lucas: 1. possibly does not have to be stored under User 2. possibly extends Book in Java but not when serializing/backend
+
+#### Activities
+
+##### BookList
+* list: Array of OwnedBooks
+* show for each item: title, author, description, status, current borrower username, (ISBN?)
+* delete
+* not necessarily an activity here if we use tabs?
+
+##### BookAddActivity (discuss)
+* fields to fill: title, author, ISBN
+* scanning from barcode, includes API call to get book details
+> BookAdd: lucas: we need to check if the isbn is in database or not. should we upsert anyway or follow database data?
+
+##### BookDetailEditActivity (discuss)
+* merge view and edit in same activity?
+* delete
+> Delete: lucas: what happens next when users delete their owned books? Tickets (cleaning up all tickets to this copy), Books (do we remove the publication or keep it)
+
+*** 
+
 ### Photographs (US 08.0X.01)
 All functionalities in this  this section of US stories can be incorporated with "add/edit book activity", and "book list activity"
+
+*** 
 
 ### Location (US 09.0X.01)
 
@@ -21,6 +62,8 @@ All functionalities in this  this section of US stories can be incorporated with
     * the Book entity class
 * To finish this child activity, the geo location should be saved to the book entity class or to the backend server
 * There should also be a "back" or "cancel" button that will cancel this activity
+
+***
 
 ### Accepting(US 05.0X.01)
 1. Accept/Decline activity
@@ -33,6 +76,7 @@ All functionalities in this  this section of US stories can be incorporated with
 * This activity allows viewing the list of accepted book requests as a borrower.
 * Get detailed information from Book entity class with its description and owner username.
 
+***
 
 ### Requesting(US 04.0X.01)
 * Requesting function should incorporates with "Main activity". Have "To request a book" button to request book
@@ -64,8 +108,8 @@ This function incorporates with Main Activity, to see the notification, user sho
    * ISBN number (unique)
    * Book name 
    * Book status(different for each user)
- 
 
+***
  
 ### User Profile (US 02.0X.01)
 1. UserProfile activity
@@ -75,6 +119,8 @@ This function incorporates with Main Activity, to see the notification, user sho
 2. User entity class
 * username: string (needs to be unique, handled when registering)
 * contact information: string
+
+***
 
 ### Searching (US 03.0X.01)
 1. Searching activity
@@ -86,6 +132,8 @@ This function incorporates with Main Activity, to see the notification, user sho
 * description: string
 * status: string
 
+***
+
 ### Borrowing (US 06.0X.01)
 1. Scanner activity
 * This is an essential activity. There should be a button that pop up the camera, which allows user to scan a ISBN code of a book
@@ -95,6 +143,9 @@ This function incorporates with Main Activity, to see the notification, user sho
 3. Entity classes
 * The camera with a functionality of scanning ISBN codes should be the main class
 * And a class that corresponds to the display of borrowed books.
+
+***
+
 ### Returning (US 07.0x.01)
 1. Scanner activity
 * This scanner activity of returning and borrowing should be the same. The only difference is the action after scanning ISBN codes
