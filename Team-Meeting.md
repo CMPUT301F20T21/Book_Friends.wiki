@@ -1,5 +1,9 @@
 # This page will keep track of our team meeting notes throughout the project
 
+### Friday Oct 9, 2020
+During the meeting:
+1. Go over the current UI and UML, discuss if anything is missing and/or need to be changed 
+
 ### Wednesday Oct 7, 2020
 During the meeting:
 1. Go over the constructed important classes and activities with the team to determine if any part needs revision 
