@@ -5,6 +5,7 @@
    * This is just some ideas, and not the final decision/implementation
 
 2. Assign each team member to either work on the UI Mockup(using Figma) or UML(using Lucidchart)
+
 Mockup - Ze, Lucas, Qi
 UML - Meilin, Khang, Trung
 
