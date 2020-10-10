@@ -6,14 +6,18 @@ During the meeting:
 
 Notes:
    * Change 'Owner' Nav to 'Your Library', having 'Your Books' and 'Borrowed Books' tabs
-   
+   * UML: choose a wrapper logic(currently NotificationManager, could be something else) bases on [firebase notification SDK](https://firebase.google.com/products/cloud-messaging)
+
 Questions to ask customer:
    * Scanning the book - do both the owner and borrowers have to scan the book for the status to change to "borrowed"?
    * Does a book allows to have multiple copies(with the same ISBN)?
    * How does borrower return a book? Does the borrower also specify a geo location for both the owner and borrowers to meet?
+   * Does firebase notification suffice for the notify user story? what kind of notification?
 
 Task for next few days:
    * Continue to work on Mock UI and UML
+   * ask questions above
+   * Discuss about the necessity of using IDs for Request and Book and User (vs. querying based on unique fields only)
 
 ### Wednesday Oct 7, 2020
 During the meeting:
