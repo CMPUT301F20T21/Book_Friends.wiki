@@ -4,6 +4,17 @@
 During the meeting:
 1. Go over the current UI and UML, discuss if anything is missing and/or need to be changed 
 
+Notes:
+   * Change 'Owner' Nav to 'Your Library', having 'Your Books' and 'Borrowed Books' tabs
+   
+Questions to ask customer:
+   * Scanning the book - do both the owner and borrowers have to scan the book for the status to change to "borrowed"?
+   * Does a book allows to have multiple copies(with the same ISBN)?
+   * How does borrower return a book? Does the borrower also specify a geo location for both the owner and borrowers to meet?
+
+Task for next few days:
+   * Continue to work on Mock UI and UML
+
 ### Wednesday Oct 7, 2020
 During the meeting:
 1. Go over the constructed important classes and activities with the team to determine if any part needs revision 
