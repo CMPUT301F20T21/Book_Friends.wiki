@@ -1,4 +1,10 @@
 # This page will keep track of our team meeting notes throughout the project
+### Monday Oct 12, 2020
+During the meeting:
+1. Go over the current UI and UML, discuss if anything is missing and/or need to be changed 
+2. Start storyboard if not already started, each UI page needs:
+    * a description on the functionality
+    * what action can bring the user to this page? (clicking which button? under what condition?)  
 
 ### Friday Oct 9, 2020
 During the meeting:
