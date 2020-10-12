@@ -7,4 +7,6 @@ we will use [figma](https://www.figma.com) for UI Mockups and sequences.
 ***
 ## LoginActivity
 This is the start page for the App if no user is signed in, this page will ask for username and password credentials for user to log in and also provide a button/link for user to create a new account. This will also be the page to display when user logout.
-![Login](https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Login%20Screen.png)
+<p align="center">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Login%20Screen.png">
+</p>
