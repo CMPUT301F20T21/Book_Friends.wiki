@@ -2,9 +2,19 @@
 ### Monday Oct 12, 2020
 During the meeting:
 1. Go over the current UI and UML, discuss if anything is missing and/or need to be changed 
-2. Start storyboard if not already started, each UI page needs:
-    * a description on the functionality
-    * what action can bring the user to this page? (clicking which button? under what condition?)  
+
+Notes:
+    * Process for borrower to return a book? Does borrower need to scan the book? Do both parties(owner & borrower) need to confirm the return?
+    * Book Details Page for Mock UI
+    * Where to put buttons for each book in the list?
+         * Fragment that can be clicked with different options
+         * Put it in the book details page
+
+Task for next few days:
+    * Storyboard: each UI page needs:
+         * a description on the functionality
+         * what action can bring the user to this page? (clicking which button? under what condition?)  
+    * Clean up and finalize UML page
 
 ### Friday Oct 9, 2020
 During the meeting:
