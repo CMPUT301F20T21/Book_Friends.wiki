@@ -6,3 +6,6 @@ Scrum
 Android Material Design
 * [Get started page](https://material.io/develop/android/docs/getting-started)
 * [Documentation](https://material.io/develop/android)
+
+Switching views in bottom navigation
+* [Exploring the Android Design Support Library: Bottom Navigation View](https://medium.com/@hitherejoe/exploring-the-android-design-support-library-bottom-navigation-drawer-548de699e8e0)
