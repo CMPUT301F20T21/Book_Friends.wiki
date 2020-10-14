@@ -17,3 +17,13 @@ This is the create account page if user clicked the "Create One" text in the Log
 <p align="center">
   <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Create%20Account.png">
 </p>
+
+***
+## YourLibrary
+This is the default page after user logged in, this page will display a list of books that the owner uploaded. The books list can be filtered by status.
+<p align="center">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Your%20Library.png">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Filter.png">
+</p>
+
+***
