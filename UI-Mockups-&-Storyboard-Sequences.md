@@ -28,3 +28,7 @@ Default page after user logged in, this page will display a list of books that t
 
 ***
 ## BorrowedBook
+This page will display a list of books that the user borrowed, user can view this page by clicking "Borrow Books" tab under YourLibrary
+<p align="center">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrowed%20Books.png">
+</p>
