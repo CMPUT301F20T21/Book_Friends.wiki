@@ -47,7 +47,7 @@ This is the page that will display the book details for a specific book, this pa
 ## RequestingList
 This page will list all requests for a specific book for owner to view, owner can decline request(s), accept a request(which will decline all other request) and specify a geographic location to meet 
 <p align="center">
-  <img width="355" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Request%20List%20of%20A%20Book.png">
-  <img width="355" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Confirm%20Request.png">
-  <img width="355" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Set%20Geo%20Location.png">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Request%20List%20of%20A%20Book.png">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Confirm%20Request.png">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Set%20Geo%20Location.png">
 </p>
