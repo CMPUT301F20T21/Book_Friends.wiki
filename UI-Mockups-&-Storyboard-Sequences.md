@@ -32,3 +32,13 @@ This page will display a list of books that the user borrowed, user can view thi
 <p align="center">
   <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrowed%20Books.png">
 </p>
+
+***
+## Bookdetails
+This is the page that will display the book details for a specific book, this page include many different functionalities:
+   * Add a book (owner only, all fields will be empty, with a save and cancel button)
+   * Edit a book (owner only, all fields are filled with details of the book, with a save and cancel button)
+   * View a book (borrower only, all fields are filled with details of the book, with a back button)
+<p align="center">
+  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20Details.png">
+</p>
