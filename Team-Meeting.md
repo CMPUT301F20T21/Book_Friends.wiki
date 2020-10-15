@@ -1,4 +1,18 @@
 # This page will keep track of our team meeting notes throughout the project
+### Friday Oct 17, 2020
+During the meeting:
+1. Go over Sprint Backlog, identify items to do in the first sprint
+2. Create issues and start assigning tasks
+
+### Wednesday Oct 15, 2020
+During the meeting:
+1. Go over the current UI and UML, finalize it and export it to github
+
+Task for next few days:
+   * Save UML and put it on Github
+   * Save Storyboard and put it on Github
+   * For each UI page, give a description
+
 ### Monday Oct 12, 2020
 During the meeting:
 1. Go over the current UI and UML, discuss if anything is missing and/or need to be changed 
