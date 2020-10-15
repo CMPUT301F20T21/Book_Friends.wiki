@@ -8,6 +8,7 @@
    * [YourLibrary](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#yourlibrary)
    * [BorrowedBook](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#borrowedbook)
    * [Add/Edit Book](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#addedit-book)
+   * [ViewBook](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#viewbook)
    * [Delete Book](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#delete-book)
    * [Requesting List](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestinglist)
    * [Profile](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#profile)
@@ -208,7 +209,7 @@ As a borrower, I want to be notified of an accepted request.
 ### US 05.04.01: [AcceptedBooksList](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#acceptedbookslist)
 As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username.
 
-### US 06.01.01: [YourLibrary](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#yourlibrary)
+### US 06.01.01: [ViewBook](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#viewbook)
 As an owner, I want to hand over a book by scanning the book ISBN code and denoting the book as borrowed.
 
 ### US 06.02.01: [AcceptedBooksList](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#acceptedbookslist)
@@ -220,7 +221,7 @@ As a borrower, I want to view a list of books I am borrowing, each book with its
 ### US 07.01.01: [BorrowedBook](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#borrowedbook)
 As a borrower, I want to hand over a book I borrowed by scanning the book ISBN code to denote the book as available.
 
-### US 07.02.01: [YourLibrary](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#yourlibrary)
+### US 07.02.01: [ViewBook](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#viewbook)
 As an owner, I want to receive a returned book by scanning the book ISBN code to confirm I have it available.
 
 ### US 08.01.01: [Add/Edit Book](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#addedit-book)
