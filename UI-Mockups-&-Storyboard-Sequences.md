@@ -56,11 +56,28 @@ This page will display a list of books that the user borrowed, user can view thi
 
 ***
 ## Add/Edit Book
-This is the page that will display the book details for a specific book, this page include different functionalities:
+This is the page for the **owner** that will display the book details for a specific book, this page include different functionalities:
    * Add a book (all the fields are empty and user have to fill it in OR scan the book to have the details autofilled)
-   * Edit a book (all the fields are filled in with the books information)
+   * Edit a book (all the fields are filled in with the books information), **available** status only
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/AddBook.png">
+</p>
+
+***
+## ViewBook
+This is the page for the **owner** that will display the book details for a specific book, along with few different functionalities:
+* RequestedBook:
+   * View All requests
+* AcceptedBook:
+   * Scan to handover
+   * View borrower information
+* BorrowedBook:
+   * Scan to receive a borrowed book
+   * View borrower information
+<p align="center">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/ViewRequestedBook.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/ViewAcceptedBook.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/ViewBorrowedBook.png">
 </p>
 
 ***
@@ -102,7 +119,7 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 
 ***
 ## AvailableBooksList
-This page will display the list of available books and the user can search the available books by keywords. 
+This page will display the list of available books for the **borrower** and the user can search the available books by keywords. 
 Click on the book will bring to the page that showing more detailed information(status,owner name,description), and the user can send a request to borrow the book
 <p align="center">
   <img width="205" height="410" 
@@ -112,7 +129,7 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 
 ***
 ## RequestedBooksList
-This page will display the list of requested books. Click on the book will bring to the page that showing more detailed information(status,owner name,description)
+This page will display the list of requested books for the **borrower**. Click on the book will bring to the page that showing more detailed information(status,owner name,description)
 <p align="center">
   <img width="205" height="410" 
 src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrower%20Screen%20(Requested).png">
@@ -121,7 +138,7 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 
 ***
 ## AcceptedBooksList
-This page will display the list of accepted books. Click on the book will bring to the page that showing more detailed information(status,owner name,description, meet location, scan to confirm borrowed)
+This page will display the list of accepted books for the **borrower**. Click on the book will bring to the page that showing more detailed information(status,owner name,description, meet location, scan to confirm borrowed)
 <p align="center">
   <img width="205" height="410" 
 src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrower%20Screen%20(Accepted).png">
