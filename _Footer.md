@@ -1,0 +1,1 @@
+[Back to top](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#table-of-contents)
