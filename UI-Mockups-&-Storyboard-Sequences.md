@@ -34,7 +34,7 @@ This page will display a list of books that the user borrowed, user can view thi
 </p>
 
 ***
-## Bookdetails
+## Add/Edit Book
 This is the page that will display the book details for a specific book, this page include many different functionalities:
    * Add a book (owner only, all fields will be empty, with a save and cancel button)
    * Edit a book (owner only, all fields are filled with details of the book, with a save and cancel button)
