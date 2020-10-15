@@ -9,3 +9,6 @@ Android Material Design
 
 Switching views in bottom navigation
 * [Exploring the Android Design Support Library: Bottom Navigation View](https://medium.com/@hitherejoe/exploring-the-android-design-support-library-bottom-navigation-drawer-548de699e8e0)
+
+Firebase
+* [User authentication](https://firebase.google.com/docs/auth/android/firebaseui)
