@@ -48,7 +48,7 @@ This is the page that will display the book details for a specific book, this pa
 
 ***
 ## Delete Book
-This is the page shows the function of deleting a book
+This is the page shows the functionality of deleting a book
    * Swipe to delete a book
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Your%20Library%20(Delete%20a%20book).png">
