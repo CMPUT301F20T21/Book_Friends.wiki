@@ -56,12 +56,8 @@ This page will list all requests for a specific book for owner to view, owner ca
 ## Profile
 This page will display the user's own profile which contains the contact information. The contact information can be edited. Click the search icon will allow the user to search other user's profiles if entering presented usernames. 
 <p align="center">
-  <img width="411" height="823" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Profile.png">
-  <img width="411" height="823" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Edit%20Profile.png">
-  <img width="411" height="823" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Search%20Profile.png">
-  <img width="411" height="823" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Other's%20Profile.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Profile.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Edit%20Profile.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Search%20Profile.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Other's%20Profile.png">
 </p>
