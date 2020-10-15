@@ -2,8 +2,9 @@
 we will use [figma](https://www.figma.com) for UI Mockups and sequences.
 
 *** 
-## Storyboard
-
+## Storyboard Sequences
+This diagram is subject to change as UI mockups evolve.
+![Storyboard Sequences Diagram](https://raw.githubusercontent.com/CMPUT301F20T21/Book_Friends/master/doc/UI%20Mockups/StoryboardSequences.png)
 ***
 ## Links of User Stories to Related UI Page
 
