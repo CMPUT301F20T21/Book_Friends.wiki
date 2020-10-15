@@ -46,6 +46,15 @@ This is the page that will display the book details for a specific book, this pa
 </p>
 
 ***
+## Delete Book
+This is the page shows the function of deleting a book
+   * Swipe to delete a book
+<p align="center">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Your%20Library%20(Delete%20a%20book).png">
+</p>
+
+
+***
 ## RequestingList
 This page will list all requests for a specific book for owner to view, owner can decline request(s), accept a request(which will decline all other request) and specify a geographic location to meet 
 <p align="center">
@@ -56,7 +65,7 @@ This page will list all requests for a specific book for owner to view, owner ca
 
 ***
 ## Profile
-This page will display the user's own profile which contains the contact information. The contact information can be edited. Click the search icon will allow the user to search other user's profiles if entering presented usernames. 
+This page will display the user's own profile which contains the contact information. The contact information can be edited. Click the search icon will allow the user to search other user's profiles if entering presented usernames
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Profile.png">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Edit%20Profile.png">
@@ -66,7 +75,7 @@ This page will display the user's own profile which contains the contact informa
 
 ***
 ## Notification
-This page will display the notifications when books are accepted or requested. 
+This page will display the notifications when books are accepted or requested
 <p align="center">
   <img width="205" height="410" 
 src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification(Incoming).png">
