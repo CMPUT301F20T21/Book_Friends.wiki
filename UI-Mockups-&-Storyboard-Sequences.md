@@ -60,3 +60,12 @@ This page will display the user's own profile which contains the contact informa
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Search%20Profile.png">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Other's%20Profile.png">
 </p>
+
+***
+## Notification
+This page will display the notifications when books are accepted or requested. 
+<p align="center">
+  <img width="205" height="410" 
+src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification(Incoming).png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification(Requested).png">
+</p>
