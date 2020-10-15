@@ -1,9 +1,20 @@
 # Table of Contents
 * [UI Tool](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#ui-tool)
 * [Storyboard Sequences](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#storyboard-sequences)
-* [Links of User Stories to UI Page](
+* [Links of User Stories to UI Page](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#links-of-user-stories-to-related-ui-page)
 * List of UI Pages
-   * 
+   * [LoginActivity](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#loginactivity)
+   * [CreateAcountActivity](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#createaccountactivity)
+   * [YourLibrary](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#yourlibrary)
+   * [BorrowedBook](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#borrowedbook)
+   * [Add/Edit Book](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#addedit-book)
+   * [Delete Book](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#delete-book)
+   * [Requesting List](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestinglist)
+   * [Profile](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#profile)
+   * [Notification](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#notification)
+   * [AvailableBooksList](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#availablebookslist)
+   * [RequestedBooksList](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestedbookslist)
+   * [AcceptedBooksList](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#acceptedbookslist)
 
 ## UI Tool
 we will use [figma](https://www.figma.com) for UI Mockups and sequences.
