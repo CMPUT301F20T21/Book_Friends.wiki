@@ -5,6 +5,9 @@ we will use [figma](https://www.figma.com) for UI Mockups and sequences.
 ## Storyboard
 
 ***
+## Links of User Stories to Related UI Page
+
+***
 ## LoginActivity
 This is the start page for the App if no user is signed in, this page will ask for username and password credentials for user to log in and also provide a button/link for user to create a new account. This will also be the page to display when user logout.
 <p align="center">
