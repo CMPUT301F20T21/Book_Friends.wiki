@@ -8,29 +8,29 @@ we will use [figma](https://www.figma.com) for UI Mockups and sequences.
 ## LoginActivity
 This is the start page for the App if no user is signed in, this page will ask for username and password credentials for user to log in and also provide a button/link for user to create a new account. This will also be the page to display when user logout.
 <p align="center">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Login%20Screen.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Login%20Screen.png">
 </p>
 
 ***
 ## CreateAccountActivity
 This page will be displyed when user clicked the "Create One" text in the LoginActivity above. It will ask user to input username, password, confirm the password, phone number and email address. The username field must be unique for each account.
 <p align="center">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Create%20Account.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Create%20Account.png">
 </p>
 
 ***
 ## YourLibrary
 Default page after user logged in, this page will display a list of books that the owner added. The books list can be filtered by status.
 <p align="center">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Your%20Library.png">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Filter.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Your%20Library.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Filter.png">
 </p>
 
 ***
 ## BorrowedBook
 This page will display a list of books that the user borrowed, user can view this page by clicking "Borrow Books" tab under YourLibrary
 <p align="center">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrowed%20Books.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrowed%20Books.png">
 </p>
 
 ***
@@ -40,16 +40,16 @@ This is the page that will display the book details for a specific book, this pa
    * Edit a book (owner only, all fields are filled with details of the book, with a save and cancel button)
    * View a book (borrower only, all fields are filled with details of the book, with a back button)
 <p align="center">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20Details.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20Details.png">
 </p>
 
 ***
 ## RequestingList
 This page will list all requests for a specific book for owner to view, owner can decline request(s), accept a request(which will decline all other request) and specify a geographic location to meet 
 <p align="center">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Request%20List%20of%20A%20Book.png">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Confirm%20Request.png">
-  <img width="411" height="823" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Set%20Geo%20Location.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Request%20List%20of%20A%20Book.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Confirm%20Request.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Set%20Geo%20Location.png">
 </p>
 
 ***
