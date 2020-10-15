@@ -76,7 +76,7 @@ This page will display the user's own profile which contains the contact informa
 
 ***
 ## Notification
-This page will display the notifications when books are accepted or requested
+This page will display the notifications when books are accepted(under INCOMING tab) or requested(under REQUESTED tab)
 <p align="center">
   <img width="205" height="410" 
 src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification(Incoming).png">
