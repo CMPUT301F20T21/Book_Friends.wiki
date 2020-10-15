@@ -1,4 +1,13 @@
 Welcome to the Book_Friends wiki!
+## Team Members
+CCID | github username
+:--: | :--:
+kdvuong | [kdvuong](https://github.com/kdvuong)
+zichang | [c25vdw](https://github.com/c25vdw)
+mlyu | [Meilin-Lyu](https://github.com/Meilin-Lyu)
+qzuo | [Kii-26](https://github.com/Kii-26)
+quoctrun | [QuocTrungTran](https://github.com/QuocTrungTran)
+zhpeng | [zhpeng811](https://github.com/zhpeng811)
 
 ## Management Center
 * [Team Meeting Notes](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
