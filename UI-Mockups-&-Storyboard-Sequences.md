@@ -35,9 +35,9 @@ This page will display a list of books that the user borrowed, user can view thi
 
 ***
 ## Add/Edit Book
-This is the page that will display the book details for a specific book, this page include many different functionalities:
-   * Add a book
-   * Edit a book
+This is the page that will display the book details for a specific book, this page include different functionalities:
+   * Add a book (all the fields are empty and user have to fill it in OR scan the book to have the details autofilled)
+   * Edit a book (all the fields are filled in with the books information)
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/AddBook.png">
 </p>
