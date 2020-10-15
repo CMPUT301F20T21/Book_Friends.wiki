@@ -85,7 +85,8 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 
 ***
 ## AvailableBooksList
-This page will display the list of available books ans the user can search the available books by keywords. Click on the book will bring to the page that showing more detailed information(status,owner name, description)
+This page will display the list of available books and the user can search the available books by keywords. 
+Click on the book will bring to the page that showing more detailed information(status,owner name,description), and the user can send a request to borrow the book
 <p align="center">
   <img width="205" height="410" 
 src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrower%20Screen%20(Available).png">
