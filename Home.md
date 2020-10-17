@@ -11,6 +11,7 @@ zhpeng | [zhpeng811](https://github.com/zhpeng811)
 
 ## Management Center
 * [Team Meeting Notes](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
+* [Sprint Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Sprint-Backlog)
 
 ## Software Requirements Center
 * [Product Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog)
