@@ -12,3 +12,6 @@ Switching views in bottom navigation
 
 Firebase
 * [User authentication](https://firebase.google.com/docs/auth/android/firebaseui)
+
+Github Commit Convention
+* use [Semantic](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
