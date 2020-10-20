@@ -1,10 +1,26 @@
 # This page will keep track of our team meeting notes throughout the project
-### Friday Oct 17, 2020
+### Monday Oct 19, 2020
+During the meeting:
+1. Progress check on assigned issues
+
+Task for next few days:
+* Study for midterm 🥇 
+
+### Friday Oct 16, 2020
 During the meeting:
 1. Go over Sprint Backlog, identify items to do in the first sprint
 2. Create issues and start assigning tasks
 
-### Wednesday Oct 15, 2020
+Task for next few days:
+* Work on your assigned issue
+  * Lucas - [#8](https://github.com/CMPUT301F20T21/Book_Friends/issues/8)
+  * Khang - [#6](https://github.com/CMPUT301F20T21/Book_Friends/issues/6)
+  * Trung - [#9](https://github.com/CMPUT301F20T21/Book_Friends/issues/9)
+  * Ze - [#7](https://github.com/CMPUT301F20T21/Book_Friends/issues/7)
+  * Meilin - [#13](https://github.com/CMPUT301F20T21/Book_Friends/issues/13)
+  * Qi - [#11](https://github.com/CMPUT301F20T21/Book_Friends/issues/11)
+
+### Wednesday Oct 14, 2020
 During the meeting:
 1. Go over the current UI and UML, finalize it and export it to github
 
