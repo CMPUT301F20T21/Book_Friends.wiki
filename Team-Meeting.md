@@ -1,4 +1,13 @@
 # This page will keep track of our team meeting notes throughout the project
+### Wednesday Oct 21, 2020
+During the meeting:
+1. Progress check on assigned issues
+2. Create issues based on user stories 
+3. discuss how a general RecyclerView can be used in multiple fragments 
+
+Task for next few days:
+* work on your assigned issues, see issue tab for detail
+
 ### Monday Oct 19, 2020
 During the meeting:
 1. Progress check on assigned issues
