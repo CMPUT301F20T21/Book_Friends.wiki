@@ -9,4 +9,4 @@
   * [UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UML-Diagram)
   * [(Resource: eclass User Story)](https://github.com/CMPUT301F20T21/Book_Friends/wiki/User-Story-(from-eclass))
 * Project Part 3
-  * [Sprint Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Sprint-Backlog)
+  * [Sprint Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Sprint-Event-Backlog)
