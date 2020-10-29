@@ -8,4 +8,10 @@ US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of
 US 02.01.01 | As an owner or borrower, I want a profile with a unique username and my contact information | 2 | [Kii-26](https://github.com/Kii-26) | [#54](https://github.com/CMPUT301F20T21/Book_Friends/issues/54)
 US 02.02.01 | As an owner or borrower, I want to edit the contact information in my profile | 1 | [Kii-26](https://github.com/Kii-26) | [#43](https://github.com/CMPUT301F20T21/Book_Friends/issues/43)
 
+List of Items accomplished this sprint that does not directly relate to User Stories:
+
+[zhpeng](https://github.com/zhpeng811) 
+* Login UI
+* Integrated add book feature to firestore
+
 
