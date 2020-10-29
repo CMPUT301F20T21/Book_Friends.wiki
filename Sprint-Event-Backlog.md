@@ -10,10 +10,17 @@ US 02.02.01 | As an owner or borrower, I want to edit the contact information in
 
 List of Items accomplished this sprint that does not directly relate to User Stories:
 
-[zhpeng](https://github.com/zhpeng811) 
-* Login UI
-* Integrated add book feature to firestore
+assignee | list of tasks |
+:--: | :--: |
+[zhpeng](https://github.com/zhpeng811) | 1. Login UI <br> 2. Integrated add book feature to firestore |
+
 
 *** 
 
 ### Sprint 2: Oct 23 - Oct 30
+
+List of Items accomplished this sprint that does not directly relate to User Stories:
+
+assignee | list of tasks |
+:--: | :--: |
+[zhpeng](https://github.com/zhpeng811) |  |
