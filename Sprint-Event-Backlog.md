@@ -14,4 +14,6 @@ List of Items accomplished this sprint that does not directly relate to User Sto
 * Login UI
 * Integrated add book feature to firestore
 
+*** 
 
+### Sprint 2: Oct 23 - Oct 30
