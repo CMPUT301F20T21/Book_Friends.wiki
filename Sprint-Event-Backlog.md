@@ -23,6 +23,7 @@ Planned USID | Planned User Story | Story Points | Assignee | Related Github Iss
 :--: | :--: | :--: | :--: | :--: |
 US 02.03.01 | As an owner or borrower, I want to retrieve and show the profile of a presented username.| 3 | [c25vdw](https://github.com/c25vdw) | [#42](https://github.com/CMPUT301F20T21/Book_Friends/issues/42) |
 US 01.04.01 | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. | 3 | [c25vdw](https://github.com/c25vdw) & [zhpeng811](https://github.com/zhpeng811) | [#60](https://github.com/CMPUT301F20T21/Book_Friends/issues/60)
+US 04.04.01 | As an owner, I want to view all the requests on one of my books.| 2 | [QuocTrungTran](https://github.com/QuocTrungTran) | [#55](https://github.com/CMPUT301F20T21/Book_Friends/issues/55)
 
 List of Items accomplished this sprint that does not directly relate to User Stories:
 
