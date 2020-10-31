@@ -8,8 +8,20 @@ What to discuss:
 3. plan onwards
 
 During the meeting:
+1. not storing url
+2. good
+3. remove User.phone and User.displayName (another PR), this PR is good.
+4. talked about browse fragment search (code design)
+5. browse page: book list starts from requests, filter for book status where not borrowed/accepted + requests where not current user. book status keep four.
 
 Tasks for next few days:
+1. create unit tests, intent tests and javadoc
+2. owned book list filter
+
+More to look into
+1. notification: look into it
+3. integrate scan to add with google books isbn api
+4. integrate browse + borrow fragments
 
 ### Wednesday Oct 21, 2020
 During the meeting:
