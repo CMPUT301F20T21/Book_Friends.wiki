@@ -2,7 +2,9 @@
 ### Friday Oct, 30, 2020
 What to discuss:
 1. discuss about storing image url in book document
-2. review all 7 PRs together, identify issues
+2. discuss [#85](https://github.com/CMPUT301F20T21/Book_Friends/pull/85/): complexity of passing data between activities
+2. discuss [#78](https://github.com/CMPUT301F20T21/Book_Friends/pull/78): discrepancy of firebaseUser and our user's phone number, possibly getting rid of it
+2. review all other PRs together, identify issues
 3. plan onwards
 
 During the meeting:
