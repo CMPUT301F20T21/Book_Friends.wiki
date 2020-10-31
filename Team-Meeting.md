@@ -1,4 +1,14 @@
 # This page will keep track of our team meeting notes throughout the project
+### Friday Oct, 30, 2020
+What to discuss:
+1. discuss about storing image url in book document
+2. review all 7 PRs together, identify issues
+3. plan onwards
+
+During the meeting:
+
+Tasks for next few days:
+
 ### Wednesday Oct 21, 2020
 During the meeting:
 1. Progress check on assigned issues
