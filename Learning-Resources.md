@@ -15,3 +15,6 @@ Firebase
 
 Github Commit Convention
 * use [Semantic](https://gist.github.com/joshbuchea/6f47e86d2510bce28f8e7f42ae84c716)
+
+Espresso
+* [Why Auto generated test fails](https://stackoverflow.com/questions/43538329/espresso-auto-generated-test-fails)
