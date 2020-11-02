@@ -1,5 +1,19 @@
 # This page will keep track of our team meeting notes throughout the project
-### Friday Oct, 30, 2020
+
+### Monday Nov 2, 2020
+What to discuss:
+1. [#88](https://github.com/CMPUT301F20T21/Book_Friends/pull/88) about test data
+2. [#83](https://github.com/CMPUT301F20T21/Book_Friends/pull/83) progress/design discussion
+3. Test cases split work: (unit + intent?)
+    - create account actions
+    - user profile edit
+    - user search
+    - add book
+    - (delete book)
+4. Javadoc split work
+5. UML + Storyboard update
+
+### Friday Oct 30, 2020
 What to discuss:
 1. discuss about storing image url in book document
 2. discuss [#85](https://github.com/CMPUT301F20T21/Book_Friends/pull/85/): complexity of passing data between activities
@@ -18,10 +32,12 @@ Tasks for next few days:
 1. create unit tests, intent tests and javadoc
 2. owned book list filter
 
-More to look into
+<details><summary>More to look into</summary>
+
 1. notification: look into it
 3. integrate scan to add with google books isbn api
 4. integrate browse + borrow fragments
+</details>
 
 ### Wednesday Oct 21, 2020
 During the meeting:
