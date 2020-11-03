@@ -13,6 +13,21 @@ What to discuss:
 4. Javadoc split work
 5. UML + Storyboard update
 
+During the meeting:
+* New firebase project used for testing ONLY
+* look into how to run multiple test concurrently without data interfering
+* demo Espresso Test Recorder 
+
+Task for next few days:
+Unit/Intent/Javadoc:
+* create account actions - Meilin
+* user profile edit - Qi
+* user search - Lucas
+* add book - Trung
+* (delete book) - Khang
+* UML Update - Khang
+* Storyboard update - Lucas & Ze
+
 ### Friday Oct 30, 2020
 What to discuss:
 1. discuss about storing image url in book document
