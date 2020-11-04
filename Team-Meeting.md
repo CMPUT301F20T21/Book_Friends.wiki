@@ -1,5 +1,27 @@
 # This page will keep track of our team meeting notes throughout the project
 
+### Wendesday Nov 4, 2020
+What to discuss:
+All the Part 3 deliverables
+1. Addressing Feedback:
+* Keep this page updated!
+2. Code Base of Prototype:
+* make sure all features are working 
+3. Code Documentation:
+* go over progress on javadoc, need javadoc on all our ViewModel classes
+4. Test Cases:
+* go over progress on the process of everyone's unit test/intent test assigned on Monday
+5. Object-Oriented Design:
+* go over progress on updated UML diagram, make sure it's transferred to GitHub from Lucid chart
+6. Product Backlog:
+* go over the updated backlog, identify any User Stories that should be marked as In Progress or Done
+7. User Interface Mockups and Storyboard Sequences:
+* go over progress on UI and Storyboard, make sure the images are transferred to GitHub from Figma
+8. Sprint Planning and Reviews:
+* That will be this page?
+9. Demonstration:
+* During tomorrow's lab time
+
 ### Monday Nov 2, 2020
 What to discuss:
 1. [#88](https://github.com/CMPUT301F20T21/Book_Friends/pull/88) about test data
