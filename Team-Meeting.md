@@ -2,6 +2,7 @@
 
 ### Wendesday Nov 4, 2020
 What to discuss:
+
 All the Part 3 deliverables
 1. Addressing Feedback:
 * Keep this page updated!
