@@ -23,6 +23,10 @@ All the Part 3 deliverables
 9. Demonstration:
 * During tomorrow's lab time
 
+Task for next few days:
+* Finish the unit test/intent tests
+* Finish Storyboard and UML and transfer the images to github
+
 ### Monday Nov 2, 2020
 What to discuss:
 1. [#88](https://github.com/CMPUT301F20T21/Book_Friends/pull/88) about test data
