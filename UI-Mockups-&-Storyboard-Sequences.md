@@ -112,11 +112,11 @@ This page will display the user's own profile which contains the contact informa
 
 ***
 ## Notification
-This page will display the notifications when books are accepted(under INCOMING tab) or requested(under REQUESTED tab)
+There will be no UI for notifications, instead a push notification that will appear on the android phone, user can click on the notification to direct them to the specific page
 <p align="center">
   <img width="205" height="410" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification(Incoming).png">
-  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification(Requested).png">
+src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification%20Accepted.png">
+  <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Notification%20Request.png">
 </p>
 
 ***
