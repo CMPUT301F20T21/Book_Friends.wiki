@@ -17,7 +17,7 @@
 | 1 | US 04.01.01 | As a borrower, I want to request a book that is not currently accepted or borrowed.| It is necessary to inform a borrower if the book is available. | Low | 2 | **TODO** |
 | 1 | US 04.02.01 | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. |It is necessary for a reader to know the details of the book. | Low | 1 | In Progress |
 | 1 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Allow the borrower to view the details of books that have been accepted. | Low | 1 | In Progress |
-| 2 | US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | Additional to 01.04.01 | Low | 2 | Done |
+| 2 | US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | Additional to 01.04.01 | Low | 2 | **TODO** |
 | 2 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | This can attract users to borrow my book | Medium | 5 | Done |
 | 2 | US 08.02.01 | As an owner, I want to delete any attached photograph for a book of mine | Owner can change a photograph if he/she accidentally selected the incorrect one | Low | 1 | **TODO** |
 | 2 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | This gives more information about the specific book | Low | 1 | Done |
