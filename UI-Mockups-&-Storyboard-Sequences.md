@@ -120,12 +120,12 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 </p>
 
 ***
-## AvailableBooksList
-This page will display the list of available books for the **borrower** and the user can search the available books by keywords. 
+## Browse
+This page will display the list of available books for the **borrower** and the user can search the available books by keywords
 Click on the book will bring to the page that showing more detailed information(status,owner name,description), and the user can send a request to borrow the book
 <p align="center">
   <img width="205" height="410" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrower%20Screen%20(Available).png">
+src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Search%20Tab.png">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20details%20(Available).png">
 </p>
 
@@ -134,7 +134,7 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 This page will display the list of requested books for the **borrower**. Click on the book will bring to the page that showing more detailed information(status,owner name,description)
 <p align="center">
   <img width="205" height="410" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrower%20Screen%20(Requested).png">
+src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Requested%20Book.png">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20details%20(Requested).png">
 </p>
 
@@ -143,7 +143,7 @@ src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups
 This page will display the list of accepted books for the **borrower**. Click on the book will bring to the page that showing more detailed information(status,owner name,description, meet location, scan to confirm borrowed)
 <p align="center">
   <img width="205" height="410" 
-src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrower%20Screen%20(Accepted).png">
+src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Accepted%20Book.png">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20details%20(Accepted).png">
 </p>
 
