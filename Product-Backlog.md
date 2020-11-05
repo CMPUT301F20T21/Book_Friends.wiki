@@ -5,18 +5,18 @@
 | Priority | US ID | Story | Rationale | Risk Level | Estimated Story Points | Status |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: | :-----------: | :-----------: |
 | 1 | US 01.01.01 | As an owner, I want to add a book in my books, each denoted with a clear, suitable description (at least title, author, and ISBN). | Adding is an essential operation for the app to have user data | Low | 5 | Done |
-| 1 | US 01.03.01 | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | This is essential for users to manage book status | High | 1 | **TODO** |
+| 1 | US 01.03.01 | As an owner or borrower, I want a book to have a status to be one of: available, requested, accepted, or borrowed. | This is essential for users to manage book status | High | 1 | In Progress|
 | 1 | US 01.04.01 | As an owner, I want to view a list of all my books, and their descriptions, statuses, and current borrowers. | Essential activity for the app. | Medium | 3 | Done |
 | 1 | US 01.07.01 | As an owner, I want to delete a book in my books. | Basic/essential activity for the app. | Low | 1 | Done |
 | 1 | US 01.06.01 | As an owner, I want to view and edit a book description in my books. | Basic/essential activity for the app. | Low | 2 | Done |
-| 1 | US 06.03.01 | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username | This let borrower to see the list of borrowed books with details| Low | 1 | **TODO** |
-| 1 | US 05.01.01 | As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.) | Allow the owner to choose to accept which request. | Low | 2 | **TODO** |
-| 1 | US 04.04.01 |As an owner, I want to view all the requests on one of my books. | It allows the owner to have the right to choose who could borrow the book. | Low | 2 | In Progress |
+| 1 | US 06.03.01 | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username | This let borrower to see the list of borrowed books with details| Low | 1 | In Progress |
+| 1 | US 05.01.01 | As an owner, I want to accept a request on one of my books. (Any other requests on the book are declined.) | Allow the owner to choose to accept which request. | Low | 2 | Done |
+| 1 | US 04.04.01 |As an owner, I want to view all the requests on one of my books. | It allows the owner to have the right to choose who could borrow the book. | Low | 2 | Done |
 | 1 | US 02.01.01 |As an owner or borrower, I want a profile with a unique username and my contact information. | Allow user to view profile info | Medium | 2 | Done |
 | 1 | US 05.02.01 | As an owner, I want to decline a request on one of my books.| Allow the owner to choose to decline which request. | Low | 2 | Done |
 | 1 | US 04.01.01 | As a borrower, I want to request a book that is not currently accepted or borrowed.| It is necessary to inform a borrower if the book is available. | Low | 2 | **TODO** |
 | 1 | US 04.02.01 | As a borrower, I want to view a list of books I have requested, each book with its description, owner username, and status. |It is necessary for a reader to know the details of the book. | Low | 1 | In Progress |
-| 1 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Allow the borrower to view the details of books that have been accepted. | Low | 1 | **TODO** |
+| 1 | US 05.04.01 | As a borrower, I want to view a list of books I have requested that are accepted, each book with its description, and owner username. | Allow the borrower to view the details of books that have been accepted. | Low | 1 | In Progress |
 | 2 | US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | Additional to 01.04.01 | Low | 2 | Done |
 | 2 | US 08.01.01 | As an owner, I want to optionally attach a photograph to a book of mine | This can attract users to borrow my book | Medium | 5 | Done |
 | 2 | US 08.02.01 | As an owner, I want to delete any attached photograph for a book of mine | Owner can change a photograph if he/she accidentally selected the incorrect one | Low | 1 | **TODO** |
