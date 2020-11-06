@@ -49,3 +49,4 @@ List of Items accomplished this sprint that does not directly relate to User Sto
 assignee | list of tasks |
 :--: | :--: |
 [zhpeng](https://github.com/zhpeng811) | 1. Intent test for login activity <br> 2. Update Mock UI and storyboard Sequences <br> 3. added javadoc for model classes|
+[QuocTrungTran](https://github.com/QuocTrungTran) | 1. Intent test for add/edit activity <br> 2. View all requests functionality including accept and reject|
