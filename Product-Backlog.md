@@ -23,7 +23,7 @@
 | 2 | US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | This gives more information about the specific book | Low | 1 | Done |
 | 2 | US 05.03.01 | As a borrower, I want to be notified of an accepted request.| Let the borrower get noticed which request has been accepted.| Low | 2 | **TODO** |
 | 2 | US 04.03.01 | As an owner, I want to be notified of a request. | The owner needs to know if anyone needs his book. | Low | 2 | **TODO** |
-| 2 | US 02.02.01 |As an owner or borrower, I want to edit the contact information in my profile. | Allow user to edit their info freely | Low | 1 | In Progress |
+| 2 | US 02.02.01 |As an owner or borrower, I want to edit the contact information in my profile. | Allow user to edit their info freely | Low | 1 | Done |
 | 2 | US 02.03.01 |As an owner or borrower, I want to retrieve and show the profile of a presented username. | Allow user to view basic info of another user | Medium | 3 | Done |
 | 2 | US 03.01.01 |As a borrower, I want to specify a keyword, and search for all books that are not currently accepted or borrowed whose description contains the keyword. | Allow user to search for available books | Medium | 3 | **TODO** |
 | 2 | US 03.02.01 |As a borrower, I want search results to show each book with its description, owner username, and status. | Allow user to see search results of any book | Medium | 3 | **TODO** |
