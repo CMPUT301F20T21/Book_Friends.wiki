@@ -33,6 +33,7 @@ List of Items accomplished this sprint that does not directly relate to User Sto
 assignee | list of tasks |
 :--: | :--: |
 [zhpeng](https://github.com/zhpeng811) | 1. Implement the edit book functionality <br> 2. Implement the delete book functionality |
+[QuocTrungTran](https://github.com/QuocTrungTran) | 1. UI for add/edit activity <br> 2. Feature to upload image from gallery |
 
 ***
 
