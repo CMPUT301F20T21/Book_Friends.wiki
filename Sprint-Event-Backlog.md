@@ -51,3 +51,4 @@ assignee | list of tasks |
 :--: | :--: |
 [zhpeng](https://github.com/zhpeng811) | 1. Intent test for login activity <br> 2. Update Mock UI and storyboard Sequences <br> 3. added javadoc for model classes|
 [QuocTrungTran](https://github.com/QuocTrungTran) | 1. Intent test for add/edit activity <br> 2. View all requests functionality including accept and reject|
+[c25vdw](https://github.com/c25vdw) | 1. Unit tests for searching user <br> 2. Setup CI
