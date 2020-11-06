@@ -40,6 +40,9 @@ List of Product backlog items to accomplish:
 Planned USID | Planned User Story | Story Points | Assignee | Related Github Issue link
 :--: | :--: | :--: | :--: | :--: |
 US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | 1 | [zhpeng811](https://github.com/zhpeng811) | [#46](https://github.com/CMPUT301F20T21/Book_Friends/issues/46)
+US 06.03.01 | As a borrower, I want to view a list of books I am borrowing, each book with its description and owner username | 1 | [kdvuong](https://github.com/kdvuong) | [#57](https://github.com/CMPUT301F20T21/Book_Friends/issues/57)
+
+**Note**: Not a lot of features planned for this week, this week we are mainly working on unit/intent tests and completing deliverables required for part 3
 
 List of Items accomplished this sprint that does not directly relate to User Stories:
 
