@@ -34,7 +34,7 @@ assignee | list of tasks |
 :--: | :--: |
 [zhpeng](https://github.com/zhpeng811) | 1. Implement the edit book functionality <br> 2. Implement the delete book functionality |
 [QuocTrungTran](https://github.com/QuocTrungTran) | 1. UI for add/edit activity <br> 2. Feature to upload image from gallery |
-
+[kdvuong](https://github.com/kdvuong) | 1. Implement request service class <br> 2. Update app UI to black and white theme |
 ***
 
 ### Sprint 1: Oct 30 - Nov 6
