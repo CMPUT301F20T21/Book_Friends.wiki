@@ -32,3 +32,8 @@ List of Items accomplished this sprint that does not directly relate to User Sto
 assignee | list of tasks |
 :--: | :--: |
 [zhpeng](https://github.com/zhpeng811) |  |
+
+***
+
+### Sprint 1: Oct 30 - Nov 6
+List of Product backlog items to accomplish:
