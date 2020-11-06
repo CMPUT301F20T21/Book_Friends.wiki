@@ -14,7 +14,7 @@ List of Items accomplished this sprint that does not directly relate to User Sto
 assignee | list of tasks |
 :--: | :--: |
 [zhpeng](https://github.com/zhpeng811) | 1. Login UI <br> 2. Integrated add book feature to firestore
-
+[kdvuong](https://github.com/kdvuong) | 1. Setup data access classes for firestore <br> 2. Implement login/signup logic
 
 *** 
 
