@@ -31,9 +31,18 @@ List of Items accomplished this sprint that does not directly relate to User Sto
 
 assignee | list of tasks |
 :--: | :--: |
-[zhpeng](https://github.com/zhpeng811) |  |
+[zhpeng](https://github.com/zhpeng811) | 1. Implement the edit book functionality <br> 2. Implement the delete book functionality |
 
 ***
 
 ### Sprint 1: Oct 30 - Nov 6
 List of Product backlog items to accomplish:
+Planned USID | Planned User Story | Story Points | Assignee | Related Github Issue link
+:--: | :--: | :--: | :--: | :--: |
+US 08.03.01 | As an owner or borrower, I want to view any attached photograph for a book | 1 | [zhpeng811](https://github.com/zhpeng811) | [#46](https://github.com/CMPUT301F20T21/Book_Friends/issues/46)
+
+List of Items accomplished this sprint that does not directly relate to User Stories:
+
+assignee | list of tasks |
+:--: | :--: |
+[zhpeng](https://github.com/zhpeng811) | 1. Intent test for login activity <br> 2. Update Mock UI and storyboard Sequences <br> 3. added javadoc for model classes|
