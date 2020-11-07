@@ -6,17 +6,15 @@ What to discuss:
 * check on the the features still left to be implemented
 * assign tasks for some of the features
 
-Notes:
+Notes and Task for next few days:
 
 Planned Features:
-* Browse Book Integration
-* Filter books in "My Books"
-* Delete Photograph
-* Book Details for borrowers
-* Map
-* Constraint ISBN to only allow 13 digits
-
-Task for next few days:
+* Browse Book Integration - Khang
+* Filter books in "My Books" - Ze
+* Delete Photograph - Lucas
+* Book Details for borrowers - Meilin
+* Map - Trung
+* Constraint ISBN to only allow 13 digits - Qi
 
 ### Wendesday Nov 4, 2020
 What to discuss:
