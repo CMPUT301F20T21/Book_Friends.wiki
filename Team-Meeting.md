@@ -14,7 +14,7 @@ Planned Features:
 * Delete Photograph
 * Book Details for borrowers
 * Map
-* 
+* Constraint ISBN to only allow 13 digits
 
 Task for next few days:
 
