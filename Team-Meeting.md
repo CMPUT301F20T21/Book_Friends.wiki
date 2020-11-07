@@ -6,6 +6,15 @@ What to discuss:
 * check on the the features still left to be implemented
 * assign tasks for some of the features
 
+Notes:
+Planned Features:
+* Browse Book Integration
+* Filter books in "My Books"
+* Delete Photograph
+* Book Details for borrowers
+* Map
+* 
+
 Task for next few days:
 
 ### Wendesday Nov 4, 2020
