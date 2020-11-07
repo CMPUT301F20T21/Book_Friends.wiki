@@ -7,6 +7,7 @@ What to discuss:
 * assign tasks for some of the features
 
 Notes:
+
 Planned Features:
 * Browse Book Integration
 * Filter books in "My Books"
