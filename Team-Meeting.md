@@ -1,5 +1,10 @@
 # This page will keep track of our team meeting notes throughout the project
 
+### Friday Nov 6, 2020
+What to discuss:
+* check on progress
+* assign tasks for browse integration
+
 ### Wendesday Nov 4, 2020
 What to discuss:
 
