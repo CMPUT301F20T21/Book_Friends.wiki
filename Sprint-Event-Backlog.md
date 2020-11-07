@@ -53,3 +53,9 @@ assignee | list of tasks |
 [QuocTrungTran](https://github.com/QuocTrungTran) | 1. Intent test for add/edit activity <br> 2. View all requests functionality including accept and reject|
 [c25vdw](https://github.com/c25vdw) | 1. Unit tests for searching user <br> 2. Setup CI
 [kdvuong](https://github.com/kdvuong) | 1. Setup general framework for unit test <br> 2. Unit tests for login and owned book list
+
+***
+### Sprint 1: Nov 6 - Nov 13
+List of Product backlog items to accomplish:
+Planned USID | Planned User Story | Story Points | Assignee | Related Github Issue link
+:--: | :--: | :--: | :--: | :--: |
