@@ -59,3 +59,4 @@ assignee | list of tasks |
 List of Product backlog items to accomplish:
 Planned USID | Planned User Story | Story Points | Assignee | Related Github Issue link
 :--: | :--: | :--: | :--: | :--: |
+US 01.05.01 | As an owner, I want to view a list of all my books, filtered by status. | 2 | [zhpeng811](https://github.com/zhpeng811) | [#49](https://github.com/CMPUT301F20T21/Book_Friends/issues/49)
