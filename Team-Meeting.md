@@ -2,8 +2,11 @@
 
 ### Friday Nov 6, 2020
 What to discuss:
-* check on progress
+* check on progress with existing PRs
+* check on the number of features still left to be implemented
 * assign tasks for browse integration
+
+Task for next few days:
 
 ### Wendesday Nov 4, 2020
 What to discuss:
