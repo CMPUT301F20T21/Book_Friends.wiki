@@ -1,4 +1,12 @@
 # This page will keep track of our team meeting notes throughout the project
+### Monday Nov 9, 2020
+What to discuss:
+* check on progress with existing PRs
+* loose discussion
+
+During the meeting:
+* agreed on Zehui's stacked buttons, agreed on further menu change
+
 
 ### Friday Nov 6, 2020
 What to discuss:
