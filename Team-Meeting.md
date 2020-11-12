@@ -11,6 +11,12 @@ What to discuss:
 
 Task for next few days:
 * address open PR reviews
+* Qi - address PR reviews(if any) and Unit test for profile edit
+* Khang - Functionality on request
+* Lucas - Browse Search
+* Meilin - Finish up Detail Page
+* Trung - Map
+* Ze - Requested page integration
 
 ### Monday Nov 9, 2020
 What to discuss:
