@@ -9,6 +9,9 @@ What to discuss:
   * [#112](https://github.com/CMPUT301F20T21/Book_Friends/pull/112) - discuss if we want to keep filter states after switching to new activity/fragment
   * [#113](https://github.com/CMPUT301F20T21/Book_Friends/pull/113) - need to wait for both #101 and #108 are merged
 
+Task for next few days:
+* address open PR reviews and work on other open user stories
+
 ### Monday Nov 9, 2020
 What to discuss:
 * check on progress with existing PRs
