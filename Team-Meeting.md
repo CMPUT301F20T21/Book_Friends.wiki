@@ -10,7 +10,7 @@ What to discuss:
   * [#113](https://github.com/CMPUT301F20T21/Book_Friends/pull/113) - need to wait for both #101 and #108 are merged
 
 Task for next few days:
-* address open PR reviews
+* Everyone - address open PR reviews
 * Qi - address PR reviews(if any) and Unit test for profile edit
 * Khang - Functionality on request
 * Lucas - Browse Search
