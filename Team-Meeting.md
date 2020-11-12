@@ -5,7 +5,7 @@ What to discuss:
   * [#101](https://github.com/CMPUT301F20T21/Book_Friends/pull/101) - Good to Merge?
   * [#108](https://github.com/CMPUT301F20T21/Book_Friends/pull/108) - need to merge master after #101 is merged
   * [#109](https://github.com/CMPUT301F20T21/Book_Friends/pull/109) - functionality working, need someone to review
-  * [#111](https://github.com/CMPUT301F20T21/Book_Friends/pull/111) 
+  * [#111](https://github.com/CMPUT301F20T21/Book_Friends/pull/111) - some comments to address
   * [#112](https://github.com/CMPUT301F20T21/Book_Friends/pull/112) - discuss if we want to keep filter states after switching to new activity/fragment
   * [#113](https://github.com/CMPUT301F20T21/Book_Friends/pull/113) - need to merge both #101 and #108
 
