@@ -1,4 +1,18 @@
 # This page will keep track of our team meeting notes throughout the project
+### Friday Nov 13, 2020
+What to discuss:
+* progress check on opened PRs(a lot :crying_cat_face:)
+  * [#108](https://github.com/CMPUT301F20T21/Book_Friends/pull/108) - ✔️ after changing to allow either 10 or 13 digits
+  * [#109](https://github.com/CMPUT301F20T21/Book_Friends/pull/109) - ✔️, two minor comments from khang
+  * [#111](https://github.com/CMPUT301F20T21/Book_Friends/pull/111) - 🔍 changes made, need someone to review again
+  * [#112](https://github.com/CMPUT301F20T21/Book_Friends/pull/112) - 🔍 fixed bug found by Lucas, need another round of review
+  * [#114](https://github.com/CMPUT301F20T21/Book_Friends/pull/114) - ✔️ looks good to merge, this might impact the "Browse" page as the page is not actually display the status of the book
+  * [#115](https://github.com/CMPUT301F20T21/Book_Friends/pull/115) - ✔️ looks good to merge
+  * [#116](https://github.com/CMPUT301F20T21/Book_Friends/pull/116) - 🔍 need someone to review, one comment from Zehui, do we want to display books that the user have requested in browse page? Seems to be duplicating with "Requested" tab in "Borrow" fragment
+  * [#117](https://github.com/CMPUT301F20T21/Book_Friends/pull/117) - 🔍 need someone to review
+
+Task for next few days:
+
 ### Wednesday Nov 11, 2020
 What to discuss:
 * progress check on opened PRs
