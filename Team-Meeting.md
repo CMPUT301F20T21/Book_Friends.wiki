@@ -12,6 +12,7 @@ What to discuss:
   * [#117](https://github.com/CMPUT301F20T21/Book_Friends/pull/117) - 🔍 need someone to review
 
 Task for next few days:
+* Try to merge all opened PRs, and assign new tasks for the detail pages
 
 ### Wednesday Nov 11, 2020
 What to discuss:
