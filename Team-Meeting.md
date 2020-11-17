@@ -30,8 +30,11 @@ Assign some tasks on the features left:
 
 Task for next few days:
 Qi - Integrate "Accepted" tab
-
-
+Trung - Continue on map
+Lucas - Refactoring code and look into notification
+Meilin - add text to all buttons in detail page
+Khang - Refactoring code and look into scanning to accept/return
+Ze - Refactoring code and disable owner to edit book if book status is not "Available"
 
 ### Friday Nov 13, 2020
 What to discuss:
