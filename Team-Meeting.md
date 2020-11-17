@@ -23,7 +23,7 @@ Assign some tasks on the features left:
 * For the "Requested" detail page, implement the text for the button to be "Waiting for Acceptance", and change the color of the button to gray in Java code(not xml file, since the button is shared in all detail pages)
   * see [here](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestedbookslist) for the mockup example
   * What happens when a request is denied?
-* For the owner's detail page, implement the feature that disable the ability to edit the book if the book status is not "Available"
+* For the owner's detail page, implement the feature that disallow owner to edit book if the book status is not "Available"
   * see [the eclass forum](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1512150) for detail
 * For the View Request Activity, should we have a button that allows the owner to reject all requests?
   * If owner rejects all request, should the status of the book change? Requested -> Available
