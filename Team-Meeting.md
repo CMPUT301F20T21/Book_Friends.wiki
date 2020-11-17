@@ -1,4 +1,32 @@
 # This page will keep track of our team meeting notes throughout the project
+### Monday Nov 16, 2020
+What to discuss:
+* Some notes on the PR that are open:
+  * [#119](https://github.com/CMPUT301F20T21/Book_Friends/pull/119) - ✔️
+  * [#118](https://github.com/CMPUT301F20T21/Book_Friends/pull/118) - ✔️ but missing the changes from 1 file(see comments in PR)
+  * [#114](https://github.com/CMPUT301F20T21/Book_Friends/pull/114) - ✔️ good to merge, we might want to disable status from displaying in the "Browse" fragment
+* Talk about Trung's progress on implementing the map
+* Talk about how to refactor Glide/GlideApp related code(see Zehui's comment in [#119](https://github.com/CMPUT301F20T21/Book_Friends/pull/119))
+
+Reminder:
+* complete the [peer review form](https://eclass.srv.ualberta.ca/mod/feedback/view.php?id=4353867) by this Friday, Nov 20.
+
+Assign some tasks on the features left:
+* Integrate "Accepted" tab (very similar to "Requested")
+* Adding a new button in detail page that will show the owner detail(like how we are showing it in Profile after searching the user)
+* Notification
+* For the owner's detail page, implement the text and/or features for buttons depending on the book status
+  * Available - Cannot think of any actions.. Maybe delete the book, or find some way to unrender the button
+  * Requested - View All Requests? Although we already have this in the three dot popup menu
+  * Accepted - Scan to hand over the book
+  * Borrowed - Scan to receive a returned book and denote it as available
+  * For the "Requested" detail page, implement the text for the button to be "Waiting for Acceptance", and try to change the color of the button to gray?
+see [here](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestedbookslist) for the mockup example, not sure if it is possible without touching the XML file
+     > What happens when a request is denied?
+
+Task for next few days:
+TBD 
+
 ### Friday Nov 13, 2020
 What to discuss:
 * progress check on opened PRs(a lot :crying_cat_face:)
