@@ -29,7 +29,9 @@ Assign some tasks on the features left:
   * If owner rejects all request, should the status of the book change? Requested -> Available
 
 Task for next few days:
-TBD 
+Qi - Integrate "Accepted" tab
+
+
 
 ### Friday Nov 13, 2020
 What to discuss:
