@@ -13,7 +13,7 @@ Reminder:
 
 Assign some tasks on the features left:
 * Integrate "Accepted" tab (very similar to "Requested")
-* Adding a new button in detail page that will show the owner detail(like how we are showing it in Profile after searching the user)
+* Adding a new button in base detail page that will show the owner detail(like how we are showing it in Profile after searching the user)
 * Notification
 * For the owner's detail page, implement the text and/or features for buttons depending on the book status
   * Available - Cannot think of any actions.. Maybe delete the book, or find some way to unrender the button
