@@ -25,6 +25,8 @@ Assign some tasks on the features left:
   * What happens when a request is denied?
 * For the owner's detail page, implement the feature that disable the ability to edit the book if the book status is not "Available"
   * see [the eclass forum](https://eclass.srv.ualberta.ca/mod/forum/discuss.php?d=1512150) for detail
+* For the View Request Activity, should we have a button that allows the owner to reject all requests?
+  * If owner rejects all request, should the status of the book change? Requested -> Available
 
 Task for next few days:
 TBD 
