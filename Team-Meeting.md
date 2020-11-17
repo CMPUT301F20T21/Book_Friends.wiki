@@ -20,8 +20,8 @@ Assign some tasks on the features left:
   * Requested - View All Requests? Although we already have this in the three dot popup menu
   * Accepted - Scan to hand over the book
   * Borrowed - Scan to receive a returned book and denote it as available
-* For the "Requested" detail page, implement the text for the button to be "Waiting for Acceptance", and change the color of the button to gray?
-see [here](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestedbookslist) for the mockup example
+* For the "Requested" detail page, implement the text for the button to be "Waiting for Acceptance", and change the color of the button to gray in Java code(not xml file, since the button is shared in all detail pages)
+  * see [here](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences#requestedbookslist) for the mockup example
   * What happens when a request is denied?
 
 Task for next few days:
