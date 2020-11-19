@@ -1,4 +1,9 @@
 # This page will keep track of our team meeting notes throughout the project
+### Wednesday Nov 18, 2020
+What to discuss:
+* Reminder: complete the [peer review form](https://eclass.srv.ualberta.ca/mod/feedback/view.php?id=4353867) by this Friday, Nov 20
+* Discuss everyone's progress on the assigned task from Monday
+
 ### Monday Nov 16, 2020
 What to discuss:
 * Some notes on the PR that are open:
