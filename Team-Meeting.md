@@ -5,9 +5,11 @@ What to discuss:
 * When should we do the demo video recording?
 
 User Stories left:
-* Map
-* Scanner 
+* Map (Integration)
+  * Also allow borrower to view the location
+* Scanner (Scan to return and owner Scan to receive)
 * Fully Integrate Borrowed Tab
+
 Nice to Have:
 * View owner information in detail page (all detail page except owned)
 * View borrower information in detail page (owned detail page with a "Borrowed" status)
