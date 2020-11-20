@@ -1,13 +1,16 @@
 # This page will keep track of our team meeting notes throughout the project
 ### Friday Nov 20, 2020
 What to discuss:
+* Talk about final deliverables
 * When should we do the demo video recording?
 
 User Stories left:
 * Map
 * Scanner 
 * Fully Integrate Borrowed Tab
-
+Nice to Have:
+* View owner information in detail page (all detail page except owned)
+* View borrower information in detail page (owned detail page with a "Borrowed" status)
 
 ### Wednesday Nov 18, 2020
 What to discuss:
