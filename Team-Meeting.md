@@ -1,4 +1,14 @@
 # This page will keep track of our team meeting notes throughout the project
+### Friday Nov 20, 2020
+What to discuss:
+* When should we do the demo video recording?
+
+User Stories left:
+* Map
+* Scanner 
+* Fully Integrate Borrowed Tab
+
+
 ### Wednesday Nov 18, 2020
 What to discuss:
 * Reminder: complete the [peer review form](https://eclass.srv.ualberta.ca/mod/feedback/view.php?id=4353867) by this Friday, Nov 20
