@@ -1,4 +1,23 @@
 # This page will keep track of our team meeting notes throughout the project
+
+### Friday Nov 20, 2020
+What to discuss:
+* exising PRs.
+
+Tasks: check is assigned
+- [x] Unit testing
+- [x] javadoc & generation & deploy on github?
+- [x] fix owned list add button hiding the last book
+- [x] fix requested detail action button "view all requests" (right now doing nothing)
+- [x] google book api
+
+Optional:
+- make async buttons progress buttons to prevent spamming
+- user detail button in the book detail activities
+
+User Stories left:
+- Done with a few WIP
+
 ### Friday Nov 20, 2020
 What to discuss:
 * Talk about final deliverables
