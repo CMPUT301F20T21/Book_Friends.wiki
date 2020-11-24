@@ -13,3 +13,4 @@
   * [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences)
   * [UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UML-Diagram)
   * [Demo Video](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Demo-Video)
+  * [Javadoc](https://cmput301f20t21.github.io/)
