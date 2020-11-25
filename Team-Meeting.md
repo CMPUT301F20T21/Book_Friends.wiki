@@ -1,6 +1,17 @@
 # This page will keep track of our team meeting notes throughout the project
+### Wednesday Nov 25, 2020
+Celebrate:
+* We have finished **All** User Stories 🎉🎉🎉🎉
 
-### Friday Nov 20, 2020
+What to Discuss:
+* Write some Unit/Intent tests
+* Javadocs
+* Done: Update Product Backlog
+* Update Mock UI and Storyboard
+* Update UML Diagram
+* Record our demo video
+
+### Monday Nov 23, 2020
 What to discuss:
 * exising PRs.
 
