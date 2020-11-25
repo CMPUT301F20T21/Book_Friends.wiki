@@ -14,6 +14,7 @@ zhpeng | [zhpeng811](https://github.com/zhpeng811)
 * [Sprint Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Sprint-Event-Backlog)
 
 ## Software Requirements Center
+* [Javadoc (external link)](https://cmput301f20t21.github.io/)
 * [Product Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Product-Backlog)
 * [Important Classes and Activities](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Important-classes-and-activities)
 * [Mock UI & Storyboard](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences)
