@@ -1,7 +1,7 @@
 
 * [Home](https://github.com/CMPUT301F20T21/Book_Friends/wiki)
 * General Management
-  * [Team Meeting Notes](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
+  * [Team Meeting Notes/Sprint Review](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
 * Project Part 2
   * [Important Classes and Activties](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Important-classes-and-activities)
   * [UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UML-Diagram)
