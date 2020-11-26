@@ -3,7 +3,7 @@
 Celebrate:
 * We have finished **All** User Stories 🎉🎉🎉🎉
 
-What to Discuss:
+What to discuss/What's left for this project:
 * Write some Unit/Intent tests
 * Javadocs
 * Done: Update Product Backlog
