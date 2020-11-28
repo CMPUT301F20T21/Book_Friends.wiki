@@ -1,4 +1,19 @@
 # This page will keep track of our team meeting notes throughout the project
+### Friday Nov 27, 2020
+Celebrate:
+* This is our last meeting 🎉🎉
+
+What to discuss:
+* Javadoc (PRs need review and approval)
+* Mock UI and Storyboard (PR need review and approval), wiki page need to be updated
+* UML
+* Video Demo
+   * Use Zoom to record
+   * Powerpoint slide on the left, emulator/phone projection on the right 
+
+Task before next Monday:
+* Write some unit test and intent test before the project due time
+
 ### Wednesday Nov 25, 2020
 Celebrate:
 * We have finished **All** User Stories 🎉🎉🎉🎉
