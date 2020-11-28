@@ -10,8 +10,7 @@ quoctrun | [QuocTrungTran](https://github.com/QuocTrungTran)
 zhpeng | [zhpeng811](https://github.com/zhpeng811)
 
 ## Management Center
-* [Team Meeting Notes](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
-* [Sprint Backlog](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Sprint-Event-Backlog)
+* [Team Meeting Notes/Sprint Review](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
 
 ## Software Requirements Center
 * [Javadoc (external link)](https://cmput301f20t21.github.io/)
