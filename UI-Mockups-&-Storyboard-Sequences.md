@@ -51,16 +51,14 @@ Default page after user logged in, this page will display a list of books that t
 
 ***
 ## Book Options for owner
-This is a popup that have two options 
-   * Delete the Book
-   * View all requests for this book
+This is a popup that have the option to delete the book
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Book%20Option.png">
 </p>
 
 ***
 ## BorrowedBook
-This page will display a list of books that the user borrowed, user can view this page by clicking "Borrow Books" tab under YourLibrary
+This page will display a list of books that the user borrowed, user can view this page by clicking "Borrowed Books" tab under YourLibrary
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/Borrowed%20Books.png">
 </p>
@@ -84,7 +82,6 @@ This is the page for the **owner** that will display the book details for a spec
    * View borrower information
 * BorrowedBook:
    * Scan to receive a borrowed book
-   * View borrower information
 <p align="center">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/ViewRequestedBook.png">
   <img width="205" height="410" src="https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UI%20Mockups/ViewAcceptedBook.png">
