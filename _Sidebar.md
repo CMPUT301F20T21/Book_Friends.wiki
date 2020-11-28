@@ -3,6 +3,7 @@
 * General Management
   * [Meeting Notes/Sprint Review](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
 * Project Part 2
+  * [UI Mockups & Storyboard Sequences](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UI-Mockups-&-Storyboard-Sequences)
   * [Important Classes and Activties](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Important-classes-and-activities)
   * [UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/wiki/UML-Diagram)
   * [(Resource: eclass User Story)](https://github.com/CMPUT301F20T21/Book_Friends/wiki/User-Story-(from-eclass))
