@@ -3,4 +3,4 @@
 
 **NOTE: There are additional notes and legends at the bottom left of the diagram
 
-![UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UML/UML_Project_301_2.png)
+![UML Diagram](https://github.com/CMPUT301F20T21/Book_Friends/blob/master/doc/UML/UML_Project_301_3.png)
