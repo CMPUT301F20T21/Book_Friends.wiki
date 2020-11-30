@@ -9,6 +9,9 @@ qzuo | [Kii-26](https://github.com/Kii-26)
 quoctrun | [QuocTrungTran](https://github.com/QuocTrungTran)
 zhpeng | [zhpeng811](https://github.com/zhpeng811)
 
+## End User/Customer Center
+* [Project Demo Video](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Demo-Video)
+
 ## Management Center
 * [Team Meeting Notes/Sprint Review](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Team-Meeting)
 
@@ -21,6 +24,3 @@ zhpeng | [zhpeng811](https://github.com/zhpeng811)
 ## Developer Center
 * [Coding Standard](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Coding-Standards)
 * [Learning Resources](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Learning-Resources)
-
-## Customer Center
-* [Project Demo Video](https://github.com/CMPUT301F20T21/Book_Friends/wiki/Demo-Video)
